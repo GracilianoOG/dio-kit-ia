@@ -48,40 +48,144 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
+Para esse desafio eu resolvi utilizar a inteligência artificial para me auxiliar nos meus estudos de espanhol. Atualmente estudo o idioma em um nível básico-intermediário e desejo melhorar minha rotina de estudos. Por isso, utilizei a IA para me auxiliar nesse planejamento com a criação de prompts reutilizáveis e na criação de um plano bem estruturado.
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Atualmente estudo espanhol todos os dias através de cursos gratuitos (como os da Kultivi) e apps no celular (MEC Idiomas, Duolingo, etc.) e quero aproveitar essa atividade para montar um plano de estudos bem elaborado e botá-lo em prática para testar se isso pode alavancar meu aprendizado no idioma.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+O primeiro modelo adaptado foi o de pesquisa. Como gosto de ler para adquirir vocabulário, modifiquei o modelo para que me retorne um artigo adaptado ao meu nível, trazendo questões e palavras importantes para a compreensão do conteúdo.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+ATALHO 01 - PESQUISA E LEITURA EM ESPANHOL
+
+Contexto:
+Sou brasileiro e estou estudando espanhol no nível A2. Quero ampliar meu vocabulário e melhorar minha compreensão de leitura por meio de artigos sobre temas variados.
+
+Instrução:
+Pesquise sobre o seguinte tema: [INSIRA O TEMA OU PERGUNTA].
+
+Com base na pesquisa, prepare um artigo em espanhol adequado ao nível A2. Utilize informações de fontes confiáveis e apresente o conteúdo com linguagem simples, frases claras e estrutura organizada.
+
+Objetivo:
+Praticar leitura em espanhol, aprender vocabulário novo e desenvolver a capacidade de compreender textos sobre diferentes assuntos.
+
+Formato da resposta:
+1. Título do artigo.
+2. Artigo em espanhol, com introdução, desenvolvimento e conclusão.
+3. Lista de 5 a 10 palavras ou expressões importantes, acompanhadas de suas traduções para o português.
+4. Cinco perguntas de compreensão sobre o artigo, sem apresentar as respostas.
+5. Fontes utilizadas, com os respectivos links.
+
+Restrições:
+- Respeite o nível A2 de espanhol.
+- Utilize frases claras e vocabulário acessível.
+- Preserve a precisão das informações pesquisadas.
+- Não apresente uma adaptação ou síntese como se fosse uma transcrição original.
+- Caso o artigo seja uma adaptação de informações de diferentes fontes, informe isso claramente.
 ```
 
+O segundo modelo adaptado foi o de revisão de textos. Após ler o texto, irei escrever um pequeno texto expressando a minha opinião. O papel da IA será efetuar as correções e retornar o feedback de acordo com o que foi pedido.
+
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+ATALHO 02 - REVISÃO E CORREÇÃO DE TEXTO EM ESPANHOL
+
+Contexto:
+Sou brasileiro e estudo espanhol no nível A2. Após ler um artigo em espanhol, escrevo minha própria opinião sobre o assunto para praticar a escrita.
+
+Instrução:
+Revise e corrija o texto que vou enviar. Identifique erros gramaticais, ortográficos e de vocabulário, explicando como posso melhorar minha escrita.
+
+Objetivo:
+Desenvolver minha capacidade de escrever em espanhol, compreender meus erros e aprender a utilizar corretamente a gramática e o vocabulário.
+
+Conteúdo de entrada:
+Título ou link do artigo lido: [INSIRA O TÍTULO OU LINK]
+
+Meu texto em espanhol:
+[COLE AQUI SEU TEXTO]
+
+Formato da resposta:
+1. Texto corrigido, preservando minhas ideias e a estrutura original sempre que possível.
+2. Lista dos erros encontrados, apresentando o trecho original, a correção e uma explicação em português.
+3. Sugestões de expressões ou construções mais naturais em espanhol.
+4. Indicação dos principais pontos que devo estudar para evitar os mesmos erros.
+
+Restrições:
+- Considere meu nível A2 de espanhol.
+- Preserve minhas ideias e meu estilo de escrita.
+- Não altere frases que já estejam corretas.
+- Diferencie erros gramaticais de simples sugestões de estilo.
+- Não utilize construções excessivamente avançadas nas correções.
+- Explique os erros de maneira simples e didática.
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+Delegação - Estudos semanais de espanhol
+
+Contexto:
+Sou brasileiro e estudo espanhol no nível A2. Quero desenvolver minha compreensão de leitura, ampliar meu vocabulário e melhorar minha escrita.
+
+Minha proposta é estudar semanalmente um artigo sobre algum tema de meu interesse. Após a leitura, escreverei minha opinião sobre o assunto em espanhol e solicitarei à IA uma revisão do texto.
+
+Instrução:
+Utilize os dois atalhos personalizados disponíveis para me auxiliar em uma rotina semanal de estudos de espanhol:
+
+1. Pesquisa e leitura em espanhol: pesquise informações sobre um tema escolhido e prepare um artigo em espanhol adequado ao nível A2, acompanhado de vocabulário, perguntas de compreensão e fontes utilizadas.
+
+2. Revisão e correção de texto em espanhol: após minha leitura e produção textual, revise meu texto, corrija os erros encontrados, explique as correções e apresente sugestões para melhorar minha escrita.
+
+Objetivo:
+Delegar à IA parte da preparação dos meus materiais de estudo e da revisão dos meus textos, tornando minha rotina de aprendizagem mais organizada e produtiva.
+
+Recursos disponíveis:
+- Atalho 01: Pesquisa e leitura em espanhol.
+- Atalho 02: Revisão e correção de texto em espanhol.
+
+Restrições:
+- Respeite meu nível A2 de espanhol.
+- Utilize fontes confiáveis e não invente informações ou referências.
+- Preserve minhas ideias e meu estilo durante as correções.
+- Não apresente respostas para atividades que ainda não tentei resolver.
+- Não avance para a etapa de correção antes que eu envie meu próprio texto.
+- Utilize explicações simples e didáticas.
+
+Critérios de sucesso:
+- Produzir artigos coerentes e adequados ao nível A2.
+- Apresentar vocabulário relevante e perguntas de compreensão.
+- Disponibilizar fontes verificáveis.
+- Corrigir meus textos e explicar os erros encontrados.
+- Fornecer orientações úteis para melhorar minha escrita em espanhol.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Após informar os dois atalhos e enviar o prompt de delegação, a IA (utilizei o ChatGPT para os exemplos abaixo) retornou o plano estruturado, indicando as etapas a serem seguidas:
+
+<img width="794" height="686" alt="image" src="https://github.com/user-attachments/assets/f72c7679-902c-495a-952d-18d78a0cfb13" />
+
+Ela indicou como ocorrerá os estudos e pede o que precisa (no caso o assunto do artigo) antes de começar:
+
+<img width="812" height="705" alt="image" src="https://github.com/user-attachments/assets/8a6cc3aa-e0a7-4882-9b13-65507ea12b18" />
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+O resultado é o artigo adaptado em espanhol de acordo com meu nível de conhecimento:
+
+<img width="810" height="752" alt="image" src="https://github.com/user-attachments/assets/f899b9b6-0c2c-49d3-9f0b-cb302e23172a" />
+
+O texto incluiu início, desenvolvimento e conclusão. Além disso, a IA resumiu o vocabulário essencial do texto resumido em uma tabela:
+
+<img width="808" height="496" alt="image" src="https://github.com/user-attachments/assets/dce9ba55-be6b-4199-b9eb-92cd95263f99" />
+
+Ademais, incluiu perguntas de compreensão de texto e reuniu as fontes utilizadas para a criação do texto adaptado. Um pequeno checklist foi criado para conferir se concluí todas as atividades propostas e é pedido um pequeno texto escrito para testar meu entendimento sobre o assunto:
+
+<img width="792" height="443" alt="image" src="https://github.com/user-attachments/assets/7bae342e-d245-449e-840e-e8b9cf8e4269" />
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Treinar com esses pequenos textos e atividades semanalmente, de certa forma, me obrigou a compreender os textos em espanhol e absorver o vocabulário de forma natural. Acredito que utilizar a inteligência artificial no aprendizado aplicada de maneira adequada pode influenciar positivamente no aprendizado de idiomas. Irei aproveitar bastante o que aprendi com essa atividade e melhorar meus processos com a IA para tirar cada vez mais proveito dessas ferramentas.
